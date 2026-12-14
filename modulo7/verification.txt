@@ -1,0 +1,23 @@
+seed s=1 n=15 inspected 16368 nontrivial cuts modulo complement; 12 size-four cuts, all isolate an adjacent degree-3 pair
+seed s=2 n=23 inspected 4194280 nontrivial cuts modulo complement; 24 size-four cuts, all isolate an adjacent degree-3 pair
+seed s=3 n=24 inspected 8388583 nontrivial cuts modulo complement; 36 size-four cuts, all isolate an adjacent degree-3 pair
+seed s=4 n=18 inspected 131053 nontrivial cuts modulo complement; 6 size-four cuts, all isolate an adjacent degree-3 pair
+seed s=5 n=19 inspected 262124 nontrivial cuts modulo complement; 18 size-four cuts, all isolate an adjacent degree-3 pair
+seed s=6 n=20 inspected 524267 nontrivial cuts modulo complement; 30 size-four cuts, all isolate an adjacent degree-3 pair
+r=3 s=1 m=38 B=real pass=1 erasure_sets=73815
+r=3 s=2 m=40 B=real pass=1 erasure_sets=91390
+r=3 s=3 m=42 B=real pass=1 erasure_sets=111930
+r=3 s=4 m=43 B=1 pass=1 erasure_sets=123410
+r=3 s=4 m=43 B=2 pass=0 erasure_sets=805
+r=3 s=4 m=44 B=real pass=1 erasure_sets=135751
+r=3 s=5 m=45 B=real pass=1 erasure_sets=148995
+r=3 s=6 m=47 B=real pass=1 erasure_sets=178365
+r=4 s=1 m=50 B=real pass=1 erasure_sets=230300
+r=4 s=2 m=52 B=real pass=1 erasure_sets=270725
+r=4 s=3 m=54 B=real pass=1 erasure_sets=316251
+r=4 s=4 m=55 B=2 pass=1 erasure_sets=341055
+r=4 s=4 m=55 B=3 pass=0 erasure_sets=1363
+r=4 s=4 m=56 B=real pass=1 erasure_sets=367290
+r=4 s=5 m=57 B=real pass=1 erasure_sets=395010
+r=4 s=6 m=59 B=real pass=1 erasure_sets=455126
+total erasure sets tested 3241581

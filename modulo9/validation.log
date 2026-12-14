@@ -1,0 +1,9 @@
+seed 0: n=22, m=50, 82,159 tree cut patterns
+seed 1: n=31, m=70, 768,211 tree cut patterns
+seed 2: n=26, m=59, 245,505 tree cut patterns
+seed 3: n=22, m=49, 82,159 tree cut patterns
+seed 4: n=26, m=58, 245,505 tree cut patterns
+Total exact seed cut patterns: 1,423,539
+224 generated graph order, size, degree and simplicity checks passed
+Expanded seed 2: 1,676,115 additional tree cut patterns
+Expanded seed 3: 768,211 additional tree cut patterns

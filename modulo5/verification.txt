@@ -1,0 +1,5 @@
+r=4: five residues verified
+r=5: five residues verified
+r=6: five residues verified
+r=8: five residues verified
+140 graph/alphabet pairs; 100763 two-erasure sets; no collisions.
