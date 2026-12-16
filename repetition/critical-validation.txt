@@ -1,0 +1,6 @@
+623 schedules: exact sizes, parity and all pair-swap distances verified
+n=12, layers=1: 36,894 binary difference classes, min distance 21
+n=12, layers=2: 36,894 binary difference classes, min distance 41
+n=12, layers=3: 36,894 binary difference classes, min distance 61
+n=13, layers=1: 106,470 binary difference classes, min distance 23
+217,152 total binary difference classes verified (up to sign)

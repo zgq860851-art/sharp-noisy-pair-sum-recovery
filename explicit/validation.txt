@@ -1,0 +1,8 @@
+block a=4 b=0: min cuts by shore size [3, 5, 6, 6]
+block a=4 b=1: min cuts by shore size [3, 5, 6, 6, 6]
+block a=5 b=0: min cuts by shore size [4, 7, 9, 10, 10]
+block a=5 b=1: min cuts by shore size [4, 7, 9, 10, 10, 10]
+block a=6 b=0: min cuts by shore size [5, 9, 12, 14, 15, 15]
+block a=6 b=1: min cuts by shore size [5, 9, 12, 14, 15, 15, 15]
+block a=6 b=2: min cuts by shore size [5, 9, 12, 14, 15, 15, 15, 15]
+Generated 3,420 exact edge lists with order/degree/simplicity checks; all passed.

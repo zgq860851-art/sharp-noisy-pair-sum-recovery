@@ -10,7 +10,17 @@ m0 = ceil(a(a+1)n/d)
 q  = d*m0 - a(a+1)n
 M  = m0 + [q ≤ a−2 and B ≥ (n−4q)/d − 1].
 ```
-Here (M) is the minimum number of queries that tolerate (t) arbitrary replacements. For real inputs the alphabet test is omitted. A fixed seed per required residue, followed by deterministic graph expansion, gives optimal graphs for all subsequent sizes in that residue. The proof does not give a simple explicit starting size (N(t)).
+Here (M) is the minimum number of queries that tolerate (t) arbitrary replacements. For real inputs the alphabet test is omitted. The original proof uses one seed per required residue and deterministic expansion. The [explicit construction](explicit/proof-zh.md) now gives a sufficient starting size of order t and builds optimal schedules without seed search. The same fixed schedule must work for every possible true total.
+
+## Later results
+
+| Regime | Result | Reproduce |
+| --- | --- | --- |
+| Large-size threshold | [Explicit linear threshold and deterministic construction](explicit/proof-zh.md). For t ≥ 25, n ≥ 26t+29 suffices; the linear order is necessary. | [Generator](explicit/generate.py) · [example](explicit/example.csv) |
+| Dense regime | [Exact counts and parity boundary](dense/proof-zh.md) for t ≥ 31 and t+3 ≤ n ≤ 2t+2. | [Generator](dense/dense.py) · [example](dense/n64-t31.csv) |
+| Repetition transitions | [Critical lines](repetition/critical-zh.md) and [the lower strip and upper neighbor](repetition/sides-zh.md) of t = λ(n−2). At n = 33 and λ = 1, tolerating 30, 31, and 32 errors needs 527, 547, and 565 measurements. | [Critical generator](repetition/repeat.py) · [Adjacent generator](repetition/sides.py) |
+
+These exact results do not classify every parameter between successive critical lines. Where an edge table has a `multiplicity` column, it gives the number of measurements of that pair.
 
 ## Proofs and reproducibility
 
@@ -30,6 +40,10 @@ python3 check.py
 (cd modulo5 && python3 check_modulo5.py)
 (cd modulo7 && g++ -O3 -std=c++17 verify_mod7.cpp -o /tmp/verify_mod7 && /tmp/verify_mod7)
 (cd modulo9 && python3 pair_sum_mod9.py --verify)
+python3 explicit/generate.py --check
+python3 dense/dense.py --verify
+python3 repetition/repeat.py --verify
+python3 repetition/sides.py --verify
 ```
 
 Related foundations include [Yang et al. on minimum edge–degree](https://doi.org/10.1016/j.dam.2013.10.028) and [Greenhill–McKay–Wang on bipartite degree sequence enumeration](https://doi.org/10.1016/j.jcta.2005.03.005). The repository records the derivations and their scope; it makes no claim of verified priority.

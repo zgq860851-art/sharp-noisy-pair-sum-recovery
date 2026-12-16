@@ -1,0 +1,2 @@
+2,695 graphs: order, size, degrees, simplicity, and all pair-swap distances checked
+5,552 synthetic nonzero balanced difference vectors checked (not exhaustive)

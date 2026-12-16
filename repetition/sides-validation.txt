@@ -1,0 +1,1 @@
+1,345 schedules, 1,199,050 swap constraints, and 46,980 support bounds checked.
